@@ -1,0 +1,40 @@
+{
+  "seed": 20261206,
+  "epochs": 3,
+  "batch": 1,
+  "grad_accum": 8,
+  "lr": 0.001,
+  "base_model": "facebook/mms-1b-all",
+  "adapter_init": "zyb",
+  "train_manifest": "data/synth_zyb/train_manifest.jsonl",
+  "history": [
+    {
+      "step": 25,
+      "epoch": 1,
+      "cer_approx": 0.11051883439943141,
+      "loss": 1.131858031488955,
+      "epoch_end": true
+    },
+    {
+      "step": 50,
+      "epoch": 2,
+      "cer_approx": 0.09463087248322148,
+      "loss": 0.573299974501133
+    },
+    {
+      "step": 50,
+      "epoch": 2,
+      "cer_approx": 0.09737029140014215,
+      "loss": 0.6426214257627726,
+      "epoch_end": true
+    },
+    {
+      "step": 75,
+      "epoch": 3,
+      "cer_approx": 0.09808102345415778,
+      "loss": 0.6233566704764962,
+      "epoch_end": true
+    }
+  ],
+  "trainable_param_names_count": 290
+}
